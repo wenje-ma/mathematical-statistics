@@ -102,7 +102,7 @@ $\blacksquare$
 
 ## 习题 1-6 (七个总体的样本分布族)
 
-设 $X_1,X_2,\ldots,X_n$ 是来自总体 $X$ 的样本, 写出两点分布, 二项分布, 泊松分布, 几何分布, 均匀分布, 指数分布, 正态分布的样本分布族.
+设 $X_1,X_2,\ldots,X_n$ 是来自总体 $X$ 的样本, 写出两点分布, 二项分布, Poisson 分布, 几何分布, 均匀分布, 指数分布, 正态分布的样本分布族.
 
 ### 解答 1-6
 
@@ -124,7 +124,7 @@ $$
 
 $\blacksquare$
 
-泊松分布 $P\left(\lambda\right)$: $\Theta=\left\{\lambda:\lambda>0\right\}$,
+Poisson 分布 $P\left(\lambda\right)$: $\Theta=\left\{\lambda:\lambda>0\right\}$,
 
 $$
 \left\{\prod_{i=1}^{n}\frac{\lambda^{x_i}}{x_i!}\mathrm{e}^{-\lambda}=\frac{\lambda^{\sum_{i=1}^{n}x_i}}{\prod_{i=1}^{n}x_i!}\mathrm{e}^{-n\lambda}:x_i\in\left\{0,1,2,\ldots\right\},\lambda>0\right\}.

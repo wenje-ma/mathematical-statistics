@@ -4,7 +4,7 @@
 > 
 > 设 $X_1,\ldots,X_n$ 是来自正态总体 $N\left(\mu,\sigma^{2}\right)$ 的样本, $\bar{X}$ 与 $S^{2}$ 分别为样本均值与样本方差, 则 $\bar{X}\sim{}N\left(\mu,\sigma^{2}/n\right)$, $\left(n-1\right)S^{2}/\sigma^{2}\sim\chi^{2}\left(n-1\right)$, 且 $\bar{X}$ 与 $S^{2}$ 相互独立. (教材 $\S2.3$, p43)
 
-> **定理 2.3.8 (指数分布样本与卡方分布的关系)**
+> **定理 2.3.8 (指数分布样本与 $\chi^{2}$ 分布的关系)**
 > 
 > 设 $X_1,\ldots,X_n$ 是来自指数分布 $E\left(\lambda\right)$ 的样本, 则 $2\lambda{}n\bar{X}\sim\chi^{2}\left(2n\right)$. (教材 $\S2.3$, p47)
 
@@ -24,7 +24,7 @@
 > 
 > 设 $\varphi\left(x\right)$ 是检验问题 $H_0:\theta\in\Theta_0$; $H_1:\theta\in\Theta_1$ 的检验函数, $0\le\alpha\le1$. 若对一切 $\theta\in\Theta_0$ 都有 $\gamma_{\varphi}\left(\theta\right)\le\alpha$, 则称 $\alpha$ 是 $\varphi$ 的一个水平, $\varphi$ 为水平为 $\alpha$ 的显著性检验. (教材 $\S5.1$, p151)
 
-## 习题 4.3-4 (瑞利型总体的参数置信区间)
+## 习题 4.3-4 (Rayleigh 型总体的参数置信区间)
 
 设 $X_1,X_2,\ldots,X_n$ 是来自总体 $X$ 的样本, 且 $X$ 的密度函数为 $f\left(x\right)=2\lambda{}x\mathrm{e}^{-\lambda{}x^{2}}$ ($x>0$), $f=0$ ($x\le0$), 求参数 $\lambda$ 的置信水平为 $1-\alpha$ 的置信区间.
 
@@ -32,7 +32,7 @@
 
 作变换 $Y=X^{2}$, 则 $Y$ 的密度为 $\lambda\mathrm{e}^{-\lambda{}y}$ ($y>0$), 即 $Y_1,\ldots,Y_n$ 是来自 $E\left(\lambda\right)$ 的样本, $Y_i=X_i^{2}$.
 
-由**定理 2.3.8 (指数分布样本与卡方分布的关系)**,
+由**定理 2.3.8 (指数分布样本与 $\chi^{2}$ 分布的关系)**,
 
 $$
 T=2\lambda\sum_{i=1}^{n}Y_i=2\lambda\sum_{i=1}^{n}X_i^{2}\sim\chi^{2}\left(2n\right),

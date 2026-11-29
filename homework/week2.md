@@ -72,9 +72,9 @@ $$
 
 $\blacksquare$
 
-## 习题 2.1-1 (泊松样本和的抽样分布)
+## 习题 2.1-1 (Poisson 样本和的抽样分布)
 
-设 $X_1,X_2,\ldots,X_n$ 是来自泊松分布总体 $P\left(\lambda\right)$ 的样本, 其分布列为
+设 $X_1,X_2,\ldots,X_n$ 是来自 Poisson 分布总体 $P\left(\lambda\right)$ 的样本, 其分布列为
 
 $$
 P\left\{X=x\right\}=\frac{\lambda^{x}}{x!}\mathrm{e}^{-\lambda},\quad{}x=0,1,2,\ldots,
@@ -84,7 +84,7 @@ $$
 
 ### 解答 2.1-1
 
-由**定义 1.4.1 (统计量)**, $T$ 是样本的函数且不含未知量, 是统计量. 由**定义 1.3.2 (简单随机样本)**, $X_1,\ldots,X_n$ 独立同分布. 泊松变量的特征函数为
+由**定义 1.4.1 (统计量)**, $T$ 是样本的函数且不含未知量, 是统计量. 由**定义 1.3.2 (简单随机样本)**, $X_1,\ldots,X_n$ 独立同分布. Poisson 变量的特征函数为
 
 $$
 \varphi_{X}\left(s\right)=E\left(\mathrm{e}^{\mathrm{i}sX}\right)=\exp\left\{\lambda\left(\mathrm{e}^{\mathrm{i}s}-1\right)\right\},
@@ -102,7 +102,7 @@ $$
 T\sim{}P\left(n\lambda\right),
 $$
 
-即 $\sum_{i=1}^{n}X_i$ 的抽样分布是参数为 $n\lambda$ 的泊松分布.
+即 $\sum_{i=1}^{n}X_i$ 的抽样分布是参数为 $n\lambda$ 的 Poisson 分布.
 
 $\blacksquare$
 

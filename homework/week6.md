@@ -84,9 +84,9 @@ $$
 
 $\blacksquare$
 
-## 习题 2.5-1 (泊松总体和的充分性)
+## 习题 2.5-1 (Poisson 总体和的充分性)
 
-设 $X_1,X_2,\ldots,X_n$ 是来自泊松分布总体 $P\left(\lambda\right)$, $\lambda>0$ 的样本,
+设 $X_1,X_2,\ldots,X_n$ 是来自 Poisson 分布总体 $P\left(\lambda\right)$, $\lambda>0$ 的样本,
 
 (1) 分别用定义法和因子分解定理法证明 $\sum{}X_i$ 为充分统计量;
 
@@ -100,7 +100,7 @@ $$
 P\left\{X_1=x_1,\ldots,X_n=x_n\right\}=\mathrm{e}^{-n\lambda}\frac{\lambda^{\sum{}x_i}}{\prod_{i=1}^{n}x_i!}.
 $$
 
-定义法. 记 $T=\sum{}X_i$, 由泊松分布的可加性 (逐项卷积即得), $T\sim{}P\left(n\lambda\right)$, 故
+定义法. 记 $T=\sum{}X_i$, 由 Poisson 分布的可加性 (逐项卷积即得), $T\sim{}P\left(n\lambda\right)$, 故
 
 $$
 P\left\{T=t\right\}=\mathrm{e}^{-n\lambda}\frac{\left(n\lambda\right)^{t}}{t!}.
@@ -142,9 +142,9 @@ $$
 
 $\blacksquare$
 
-## 习题 2.5-5 (瑞利总体的充分统计量)
+## 习题 2.5-5 (Rayleigh 总体的充分统计量)
 
-设 $X_1,X_2,\ldots,X_n$ 是来自瑞利分布的样本, 其密度函数为 $f\left(x\right)=2\theta{}x\mathrm{e}^{-\theta{}x^{2}}$ ($x>0$), $f\left(x\right)=0$ (其他). 试给出一个充分统计量.
+设 $X_1,X_2,\ldots,X_n$ 是来自 Rayleigh 分布的样本, 其密度函数为 $f\left(x\right)=2\theta{}x\mathrm{e}^{-\theta{}x^{2}}$ ($x>0$), $f\left(x\right)=0$ (其他). 试给出一个充分统计量.
 
 ### 解答 2.5-5
 
@@ -216,13 +216,13 @@ $$
 
 $\blacksquare$
 
-## 习题 2.6-1 (泊松总体和的完备性)
+## 习题 2.6-1 (Poisson 总体和的完备性)
 
-设 $X_1,X_2,\ldots,X_n$ 是来自泊松分布总体 $P\left(\lambda\right)$, $\lambda>0$ 的样本, 证明 $\sum_{i=1}^{n}X_i$ 为完备统计量.
+设 $X_1,X_2,\ldots,X_n$ 是来自 Poisson 分布总体 $P\left(\lambda\right)$, $\lambda>0$ 的样本, 证明 $\sum_{i=1}^{n}X_i$ 为完备统计量.
 
 ### 解答 2.6-1
 
-记 $T=\sum_{i=1}^{n}X_i$, 由泊松分布的可加性, $T\sim{}P\left(n\lambda\right)$, 即
+记 $T=\sum_{i=1}^{n}X_i$, 由 Poisson 分布的可加性, $T\sim{}P\left(n\lambda\right)$, 即
 
 $$
 P_{\lambda}\left\{T=k\right\}=\mathrm{e}^{-n\lambda}\frac{\left(n\lambda\right)^{k}}{k!},\quad{}k=0,1,2,\ldots
@@ -244,9 +244,9 @@ $$
 
 $\blacksquare$
 
-## 习题 2.6-5 (瑞利总体的完备统计量)
+## 习题 2.6-5 (Rayleigh 总体的完备统计量)
 
-设 $X_1,X_2,\ldots,X_n$ 是来自瑞利分布的样本, 其密度函数为 $f\left(x\right)=2\theta{}x\mathrm{e}^{-\theta{}x^{2}}$ ($x>0$), $f\left(x\right)=0$ (其他). 试给出一个完备统计量.
+设 $X_1,X_2,\ldots,X_n$ 是来自 Rayleigh 分布的样本, 其密度函数为 $f\left(x\right)=2\theta{}x\mathrm{e}^{-\theta{}x^{2}}$ ($x>0$), $f\left(x\right)=0$ (其他). 试给出一个完备统计量.
 
 ### 解答 2.6-5
 

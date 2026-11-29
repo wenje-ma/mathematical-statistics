@@ -4,13 +4,13 @@
 > 
 > 设总体 $X$ 的分布为 $F$, $X_1,X_2,\ldots,X_n$ 是从 $X$ 中抽取的容量为 $n$ 的样本. 若 $X_1,X_2,\ldots,X_n$ 相互独立, 且都与总体 $X$ 同分布, 则称它们是简单随机样本, 简称样本. (教材 $\S1.3$, p7)
 
-> **定义 2.2.1 (卡方分布)**
+> **定义 2.2.1 ($\chi^{2}$ 分布)**
 > 
-> 设 $X_1,X_2,\ldots,X_n$ 独立同分布, 且 $X_1\sim{}N\left(0,1\right)$, 令 $\xi=X_1^{2}+X_2^{2}+\cdots+X_n^{2}$, 则称 $\xi$ 是自由度为 $n$ 的卡方变量, 其分布称为自由度为 $n$ 的卡方分布, 记作 $\xi\sim\chi^{2}\left(n\right)$, $n$ 为独立随机变量的个数. (教材 $\S2.2$, p23)
+> 设 $X_1,X_2,\ldots,X_n$ 独立同分布, 且 $X_1\sim{}N\left(0,1\right)$, 令 $\xi=X_1^{2}+X_2^{2}+\cdots+X_n^{2}$, 则称 $\xi$ 是自由度为 $n$ 的 $\chi^{2}$ 变量, 其分布称为自由度为 $n$ 的 $\chi^{2}$ 分布, 记作 $\xi\sim\chi^{2}\left(n\right)$, $n$ 为独立随机变量的个数. (教材 $\S2.2$, p23)
 
-> **定理 2.2.1 (卡方分布的密度)**
+> **定理 2.2.1 ($\chi^{2}$ 分布的密度)**
 > 
-> 设 $\xi\sim\chi^{2}\left(n\right)$, 则 $\xi$ 的密度函数为 $f\left(x\right)=\frac{1}{2^{n/2}\Gamma\left(n/2\right)}x^{n/2-1}\mathrm{e}^{-x/2}$ ($x>0$), $f\left(x\right)=0$ ($x\le0$), 其中 $\Gamma\left(\alpha\right)=\int_{0}^{+\infty}x^{\alpha-1}\mathrm{e}^{-x}\,\mathrm{d}x$ ($\alpha>0$) 是伽马函数. (教材 $\S2.2$, p24)
+> 设 $\xi\sim\chi^{2}\left(n\right)$, 则 $\xi$ 的密度函数为 $f\left(x\right)=\frac{1}{2^{n/2}\Gamma\left(n/2\right)}x^{n/2-1}\mathrm{e}^{-x/2}$ ($x>0$), $f\left(x\right)=0$ ($x\le0$), 其中 $\Gamma\left(\alpha\right)=\int_{0}^{+\infty}x^{\alpha-1}\mathrm{e}^{-x}\,\mathrm{d}x$ ($\alpha>0$) 是 $\Gamma$ 函数. (教材 $\S2.2$, p24)
 
 > **定义 2.2.2 (t 分布)**
 > 
@@ -46,7 +46,7 @@ $$
 X_1-2X_2+3X_3\sim{}N\left(0,1+4+9\right)=N\left(0,14\right),\quad4X_4-5X_5\sim{}N\left(0,16+25\right)=N\left(0,41\right).
 $$
 
-(1) 由上式, $\frac{X_1-2X_2+3X_3}{\sqrt{14}}\sim{}N\left(0,1\right)$, $\frac{4X_4-5X_5}{\sqrt{41}}\sim{}N\left(0,1\right)$. 两组变量互不涉及同一 $X_i$, 故两个标准化变量相互独立. 由**定义 2.2.1 (卡方分布)**, 取
+(1) 由上式, $\frac{X_1-2X_2+3X_3}{\sqrt{14}}\sim{}N\left(0,1\right)$, $\frac{4X_4-5X_5}{\sqrt{41}}\sim{}N\left(0,1\right)$. 两组变量互不涉及同一 $X_i$, 故两个标准化变量相互独立. 由**定义 2.2.1 ($\chi^{2}$ 分布)**, 取
 
 $$
 a=\frac{1}{14},\quad{}b=\frac{1}{41},
@@ -56,7 +56,7 @@ $$
 
 $\blacksquare$
 
-(2) 记 $U=\sum_{i=1}^{3}X_i$, $V=\sum_{i=4}^{5}X_i^{2}$. 由独立性, $U\sim{}N\left(0,3\right)$, 故 $U/\sqrt{3}\sim{}N\left(0,1\right)$. 又 $X_4,X_5$ 是 $N\left(0,1\right)$ 变量, 由**定义 2.2.1 (卡方分布)**, $V\sim\chi^{2}\left(2\right)$. $U$ 只含 $X_1,X_2,X_3$, $V$ 只含 $X_4,X_5$, 故 $U$ 与 $V$ 相互独立. 按**定义 2.2.2 (t 分布)**,
+(2) 记 $U=\sum_{i=1}^{3}X_i$, $V=\sum_{i=4}^{5}X_i^{2}$. 由独立性, $U\sim{}N\left(0,3\right)$, 故 $U/\sqrt{3}\sim{}N\left(0,1\right)$. 又 $X_4,X_5$ 是 $N\left(0,1\right)$ 变量, 由**定义 2.2.1 ($\chi^{2}$ 分布)**, $V\sim\chi^{2}\left(2\right)$. $U$ 只含 $X_1,X_2,X_3$, $V$ 只含 $X_4,X_5$, 故 $U$ 与 $V$ 相互独立. 按**定义 2.2.2 (t 分布)**,
 
 $$
 \frac{U/\sqrt{3}}{\sqrt{V/2}}\sim{}t\left(2\right).
@@ -72,7 +72,7 @@ $$
 
 $\blacksquare$
 
-(3) 由**定义 2.2.1 (卡方分布)**, $\sum_{i=1}^{3}X_i^{2}\sim\chi^{2}\left(3\right)$, $\sum_{i=4}^{5}X_i^{2}\sim\chi^{2}\left(2\right)$, 且两者独立. 按**定义 2.2.3 (F 分布)**,
+(3) 由**定义 2.2.1 ($\chi^{2}$ 分布)**, $\sum_{i=1}^{3}X_i^{2}\sim\chi^{2}\left(3\right)$, $\sum_{i=4}^{5}X_i^{2}\sim\chi^{2}\left(2\right)$, 且两者独立. 按**定义 2.2.3 (F 分布)**,
 
 $$
 \frac{\left(\sum_{i=1}^{3}X_i^{2}\right)/3}{\left(\sum_{i=4}^{5}X_i^{2}\right)/2}\sim{}F\left(3,2\right).
@@ -82,7 +82,7 @@ $$
 
 $\blacksquare$
 
-## 习题 2.2-2 (卡方分布的各阶原点矩)
+## 习题 2.2-2 ($\chi^{2}$ 分布的各阶原点矩)
 
 设随机变量 $X$ 服从自由度为 $n$ 的 $\chi^{2}$ 分布, 证明:
 
@@ -94,7 +94,7 @@ $$
 
 ### 解答 2.2-2
 
-由**定理 2.2.1 (卡方分布的密度)**, $X$ 的密度只在 $x>0$ 处非零, 且为 $\frac{1}{2^{n/2}\Gamma\left(n/2\right)}x^{n/2-1}\mathrm{e}^{-x/2}$. 故
+由**定理 2.2.1 ($\chi^{2}$ 分布的密度)**, $X$ 的密度只在 $x>0$ 处非零, 且为 $\frac{1}{2^{n/2}\Gamma\left(n/2\right)}x^{n/2-1}\mathrm{e}^{-x/2}$. 故
 
 $$
 E\left(X^{k}\right)=\frac{1}{2^{n/2}\Gamma\left(n/2\right)}\int_{0}^{+\infty}x^{n/2+k-1}\mathrm{e}^{-x/2}\,\mathrm{d}x.
@@ -130,7 +130,7 @@ $$
 
 $\blacksquare$
 
-## 习题 2.2-3 (概率积分变换与卡方和)
+## 习题 2.2-3 (概率积分变换与 $\chi^{2}$ 和)
 
 设某连续型总体 $X$ 的分布函数 $F\left(x\right)$ 是连续的严格单调递增函数, $X_1,X_2,\ldots,X_n$ 是来自总体 $X$ 的样本, 证明:
 
@@ -156,9 +156,9 @@ $$
 P\left\{W_i>t\right\}=P\left\{-2\ln{}Y_i>t\right\}=P\left\{Y_i<\mathrm{e}^{-t/2}\right\}=\mathrm{e}^{-t/2},
 $$
 
-故 $W_i$ 的分布函数为 $1-\mathrm{e}^{-t/2}$ ($t>0$), 密度为 $\frac{1}{2}\mathrm{e}^{-t/2}$. 由**定理 2.2.1 (卡方分布的密度)** 取 $n=2$, 该密度正是 $\chi^{2}\left(2\right)$ 的密度, 故 $W_i\sim\chi^{2}\left(2\right)$.
+故 $W_i$ 的分布函数为 $1-\mathrm{e}^{-t/2}$ ($t>0$), 密度为 $\frac{1}{2}\mathrm{e}^{-t/2}$. 由**定理 2.2.1 ($\chi^{2}$ 分布的密度)** 取 $n=2$, 该密度正是 $\chi^{2}\left(2\right)$ 的密度, 故 $W_i\sim\chi^{2}\left(2\right)$.
 
-$W_1,\ldots,W_n$ 相互独立. 按**定义 2.2.1 (卡方分布)**, $\chi^{2}\left(2\right)$ 是 $2$ 个独立 $N\left(0,1\right)$ 变量的平方和, 把 $n$ 个这样的平方和再相加, 得到 $2n$ 个独立 $N\left(0,1\right)$ 变量的平方和, 故
+$W_1,\ldots,W_n$ 相互独立. 按**定义 2.2.1 ($\chi^{2}$ 分布)**, $\chi^{2}\left(2\right)$ 是 $2$ 个独立 $N\left(0,1\right)$ 变量的平方和, 把 $n$ 个这样的平方和再相加, 得到 $2n$ 个独立 $N\left(0,1\right)$ 变量的平方和, 故
 
 $$
 U=\sum_{i=1}^{n}W_i\sim\chi^{2}\left(2n\right).
@@ -166,9 +166,9 @@ $$
 
 $\blacksquare$
 
-## 习题 2.2-6 (伽马分布的性质)
+## 习题 2.2-6 ($\Gamma$ 分布的性质)
 
-设随机变量 $X$ 服从参数为 $\alpha$, $\lambda$ 的伽马分布 $Ga\left(\alpha,\lambda\right)$, $\alpha>0$, $\lambda>0$. 证明:
+设随机变量 $X$ 服从参数为 $\alpha$, $\lambda$ 的 $\Gamma$ 分布 $Ga\left(\alpha,\lambda\right)$, $\alpha>0$, $\lambda>0$. 证明:
 
 (1) $X$ 的特征函数为 $\varphi\left(t\right)=\left(1-\frac{\mathrm{i}t}{\lambda}\right)^{-\alpha}$;
 
@@ -182,7 +182,7 @@ $\blacksquare$
 
 ### 解答 2.2-6
 
-本题的伽马分布取形状参数 $\alpha$ 与率参数 $\lambda$, 密度为
+本题的 $\Gamma$ 分布取形状参数 $\alpha$ 与率参数 $\lambda$, 密度为
 
 $$
 f\left(x\right)=\frac{\lambda^{\alpha}}{\Gamma\left(\alpha\right)}x^{\alpha-1}\mathrm{e}^{-\lambda{}x}\quad\left(x>0\right),\quad{}f\left(x\right)=0\quad\left(x\le0\right).
@@ -226,7 +226,7 @@ $$
 \varphi_{\sum{}X_i}\left(t\right)=\prod_{i=1}^{n}\left(1-\frac{\mathrm{i}t}{\lambda}\right)^{-\alpha_i}=\left(1-\frac{\mathrm{i}t}{\lambda}\right)^{-\left(\alpha_1+\cdots+\alpha_n\right)}.
 $$
 
-这正是 $Ga\left(\alpha_1+\cdots+\alpha_n,\lambda\right)$ 的特征函数. 特征函数与分布一一对应, 故和服从该伽马分布.
+这正是 $Ga\left(\alpha_1+\cdots+\alpha_n,\lambda\right)$ 的特征函数. 特征函数与分布一一对应, 故和服从该 $\Gamma$ 分布.
 
 $\blacksquare$
 
@@ -236,7 +236,7 @@ $$
 f\left(x\right)=\frac{\left(1/2\right)^{n/2}}{\Gamma\left(n/2\right)}x^{n/2-1}\mathrm{e}^{-x/2}=\frac{1}{2^{n/2}\Gamma\left(n/2\right)}x^{n/2-1}\mathrm{e}^{-x/2},\quad{}x>0,
 $$
 
-与**定理 2.2.1 (卡方分布的密度)** 所给 $\chi^{2}\left(n\right)$ 的密度完全一致, 故 $Ga\left(n/2,1/2\right)$ 就是 $\chi^{2}\left(n\right)$ 分布.
+与**定理 2.2.1 ($\chi^{2}$ 分布的密度)** 所给 $\chi^{2}\left(n\right)$ 的密度完全一致, 故 $Ga\left(n/2,1/2\right)$ 就是 $\chi^{2}\left(n\right)$ 分布.
 
 $\blacksquare$
 
@@ -244,19 +244,19 @@ $\blacksquare$
 
 $\blacksquare$
 
-## 习题 2.2-7 (卡方之比与卡方之和的独立性)
+## 习题 2.2-7 ($\chi^{2}$ 之比与 $\chi^{2}$ 之和的独立性)
 
 设随机变量 $X\sim\chi^{2}\left(m\right)$, $Y\sim\chi^{2}\left(n\right)$, 且 $X$ 与 $Y$ 相互独立, 证明 $U=X/Y$ 与 $V=X+Y$ 相互独立.
 
 ### 解答 2.2-7
 
-由**定理 2.2.1 (卡方分布的密度)**, $\left(X,Y\right)$ 的联合密度为
+由**定理 2.2.1 ($\chi^{2}$ 分布的密度)**, $\left(X,Y\right)$ 的联合密度为
 
 $$
 f\left(x,y\right)=\frac{1}{2^{\left(m+n\right)/2}\Gamma\left(m/2\right)\Gamma\left(n/2\right)}x^{m/2-1}y^{n/2-1}\mathrm{e}^{-\left(x+y\right)/2},\quad{}x>0,y>0.
 $$
 
-作变换 $u=x/y$, $v=x+y$, 其逆为 $x=\frac{uv}{1+u}$, $y=\frac{v}{1+u}$, 定义域为 $u>0$, $v>0$. 雅可比行列式为
+作变换 $u=x/y$, $v=x+y$, 其逆为 $x=\frac{uv}{1+u}$, $y=\frac{v}{1+u}$, 定义域为 $u>0$, $v>0$. Jacobi 行列式为
 
 $$
 J=\frac{\partial\left(x,y\right)}{\partial\left(u,v\right)}=\frac{v}{\left(1+u\right)^{2}}.
@@ -296,7 +296,7 @@ $$
 
 因为 $\ln\left(1+s\right)=s+o\left(s\right)$, 取 $s=x^{2}/n$ 得 $\frac{n}{2}\ln\left(1+\frac{x^{2}}{n}\right)\to\frac{x^{2}}{2}$. 故幂因子的极限为 $\mathrm{e}^{-x^{2}/2}$.
 
-再处理常数. 由 $\Gamma\left(\frac{n}{2}+\frac{1}{2}\right)\left/\Gamma\left(\frac{n}{2}\right)\right.\sim\left(\frac{n}{2}\right)^{1/2}$ (斯特林公式的直接推论), 有
+再处理常数. 由 $\Gamma\left(\frac{n}{2}+\frac{1}{2}\right)\left/\Gamma\left(\frac{n}{2}\right)\right.\sim\left(\frac{n}{2}\right)^{1/2}$ (Stirling 公式的直接推论), 有
 
 $$
 \frac{\Gamma\left(\frac{n+1}{2}\right)}{\Gamma\left(\frac{n}{2}\right)\sqrt{n\pi}}\sim\frac{\sqrt{n/2}}{\sqrt{n\pi}}=\frac{1}{\sqrt{2\pi}}.

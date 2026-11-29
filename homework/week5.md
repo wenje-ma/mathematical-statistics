@@ -8,7 +8,7 @@
 > 
 > 设总体 $X$ 的分布函数为 $F\left(x\right)$, 密度函数为 $f\left(x\right)$, 则第 $r$ 个顺序统计量的密度为 $f_{\left(r\right)}\left(x\right)=\frac{n!}{\left(r-1\right)!\left(n-r\right)!}\left[F\left(x\right)\right]^{r-1}\left[1-F\left(x\right)\right]^{n-r}f\left(x\right)$; 特别地 $X_{\left(n\right)}$ 的分布函数为 $\left[F\left(x\right)\right]^{n}$. (教材 $\S2.1$, p21)
 
-> **定理 2.2.1 (卡方分布的密度)**
+> **定理 2.2.1 ($\chi^{2}$ 分布的密度)**
 > 
 > 设 $\xi\sim\chi^{2}\left(n\right)$, 则 $\xi$ 的密度函数为 $f\left(x\right)=\frac{1}{2^{n/2}\Gamma\left(n/2\right)}x^{n/2-1}\mathrm{e}^{-x/2}$ ($x>0$), $f\left(x\right)=0$ ($x\le0$). (教材 $\S2.2$, p24)
 
@@ -16,7 +16,7 @@
 > 
 > 当样本容量 $n$ 趋于无穷时, 统计量的分布趋于某个确定的分布, 则称该分布为该统计量的极限分布, 亦称渐近分布. (教材 $\S2.3$, p49)
 
-> **定理 2.3.9 (斯卢茨基引理)**
+> **定理 2.3.9 (Slutsky 引理)**
 > 
 > 设 $\left\{X_n\right\}$ 与 $\left\{Y_n\right\}$ 是两个随机变量序列, 当 $n\to+\infty$ 时 $X_n\xrightarrow{L}N\left(0,1\right)$, $Y_n\xrightarrow{P}c$ ($c$ 为常数), 则 $X_n/Y_n\xrightarrow{L}N\left(0,1\right)$ 且 $X_nY_n\xrightarrow{L}N\left(0,c\right)$, 后者指 $N\left(0,c^{2}\right)$. (教材 $\S2.3$, p51)
 
@@ -54,13 +54,13 @@ $X_1,\ldots,X_n$ 独立同分布, 方差有限且为正, 由中心极限定理, 
 
 $\blacksquare$
 
-## 习题 2.3-20 (泊松总体用样本均值估计方差的极限分布)
+## 习题 2.3-20 (Poisson 总体用样本均值估计方差的极限分布)
 
-若 $X_1,X_2,\ldots,X_n$ 是来自泊松分布总体 $P\left(\lambda\right)$, $\lambda>0$ 的样本, 求 $\frac{\bar{X}-\lambda}{\sqrt{\bar{X}/n}}$ 的极限分布.
+若 $X_1,X_2,\ldots,X_n$ 是来自 Poisson 分布总体 $P\left(\lambda\right)$, $\lambda>0$ 的样本, 求 $\frac{\bar{X}-\lambda}{\sqrt{\bar{X}/n}}$ 的极限分布.
 
 ### 解答 2.3-20
 
-泊松分布 $P\left(\lambda\right)$ 的均值与方差同为 $\lambda$. 由中心极限定理,
+Poisson 分布 $P\left(\lambda\right)$ 的均值与方差同为 $\lambda$. 由中心极限定理,
 
 $$
 U_n=\frac{\bar{X}-\lambda}{\sqrt{\lambda/n}}\xrightarrow{L}N\left(0,1\right).
@@ -78,7 +78,7 @@ $$
 \frac{\bar{X}-\lambda}{\sqrt{\bar{X}/n}}=\frac{\bar{X}-\lambda}{\sqrt{\lambda/n}}\cdot\sqrt{\frac{\lambda}{\bar{X}}}=U_nV_n.
 $$
 
-由**定理 2.3.9 (斯卢茨基引理)**, $U_nV_n\xrightarrow{L}N\left(0,1\right)$. 按**定义 2.3.1 (极限分布)**, 所求极限分布为 $N\left(0,1\right)$.
+由**定理 2.3.9 (Slutsky 引理)**, $U_nV_n\xrightarrow{L}N\left(0,1\right)$. 按**定义 2.3.1 (极限分布)**, 所求极限分布为 $N\left(0,1\right)$.
 
 $\blacksquare$
 
@@ -124,7 +124,7 @@ $$
 f_{\left(1\right)\left(n\right)}\left(x,y\right)=n\left(n-1\right)\left(y-x\right)^{n-2},\quad0<{}x<{}y<1.
 $$
 
-作变换 $r=y-x$, 保留 $x$, 则 $y=x+r$, 雅可比行列式为 $1$. 在 $x$ 上积分, 范围为 $0<{}x<1-r$, 得
+作变换 $r=y-x$, 保留 $x$, 则 $y=x+r$, Jacobi 行列式为 $1$. 在 $x$ 上积分, 范围为 $0<{}x<1-r$, 得
 
 $$
 f_{R_n}\left(r\right)=n\left(n-1\right)r^{n-2}\left(1-r\right),\quad0<{}r<1.
@@ -156,7 +156,7 @@ $$
 \lim_{n\to+\infty}P\left\{Z>z\right\}=\mathrm{e}^{-z/2}\left(1+\frac{z}{2}\right).
 $$
 
-由**定理 2.2.1 (卡方分布的密度)** 取 $n=4$, $\chi^{2}\left(4\right)$ 的密度为 $\frac{1}{4}x\mathrm{e}^{-x/2}$, 其尾概率为
+由**定理 2.2.1 ($\chi^{2}$ 分布的密度)** 取 $n=4$, $\chi^{2}\left(4\right)$ 的密度为 $\frac{1}{4}x\mathrm{e}^{-x/2}$, 其尾概率为
 
 $$
 \int_{z}^{+\infty}\frac{1}{4}x\mathrm{e}^{-x/2}\,\mathrm{d}x=\frac{1}{4}\left(z+2\right)\mathrm{e}^{-z/2}=\mathrm{e}^{-z/2}\left(1+\frac{z}{2}\right),
@@ -202,9 +202,9 @@ $$
 
 $\blacksquare$
 
-## 习题 2.4-4 (拉普拉斯总体的样本分布族)
+## 习题 2.4-4 (Laplace 总体的样本分布族)
 
-设 $X_1,X_2,\ldots,X_n$ 是来自拉普拉斯分布的样本, 其密度函数为 $f\left(x\right)=\frac{1}{2\theta}\mathrm{e}^{-\left|x\right|/\theta}$, $-\infty<{}x<+\infty$, $\theta>0$. 证明样本分布族是指数族, 并表成指数族的自然形式, 求出自然参数空间.
+设 $X_1,X_2,\ldots,X_n$ 是来自 Laplace 分布的样本, 其密度函数为 $f\left(x\right)=\frac{1}{2\theta}\mathrm{e}^{-\left|x\right|/\theta}$, $-\infty<{}x<+\infty$, $\theta>0$. 证明样本分布族是指数族, 并表成指数族的自然形式, 求出自然参数空间.
 
 ### 解答 2.4-4
 
@@ -238,9 +238,9 @@ $$
 
 $\blacksquare$
 
-## 习题 2.4-5 (瑞利总体的样本分布族)
+## 习题 2.4-5 (Rayleigh 总体的样本分布族)
 
-设 $X_1,X_2,\ldots,X_n$ 是来自瑞利分布的样本, 其密度函数为 $f\left(x\right)=2\theta{}x\mathrm{e}^{-\theta{}x^{2}}$ ($x>0$), $f\left(x\right)=0$ (其他), $\theta>0$. 证明样本分布族是指数族, 并表示成指数族的自然形式, 求出自然参数空间.
+设 $X_1,X_2,\ldots,X_n$ 是来自 Rayleigh 分布的样本, 其密度函数为 $f\left(x\right)=2\theta{}x\mathrm{e}^{-\theta{}x^{2}}$ ($x>0$), $f\left(x\right)=0$ (其他), $\theta>0$. 证明样本分布族是指数族, 并表示成指数族的自然形式, 求出自然参数空间.
 
 ### 解答 2.4-5
 

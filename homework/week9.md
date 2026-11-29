@@ -22,7 +22,7 @@
 
 > **定义 3.6.1 (正则分布族)**
 > 
-> 单参数分布族 $F=\left\{f\left(x,\theta\right):\theta\in\Theta\right\}$ 若满足: (1) $\Theta$ 是直线上的开区间; (2) 对任意 $\theta\in\Theta$, $f\left(x,\theta\right)>0$, 支撑与参数无关; (3) $\partial{}f/\partial\theta$ 对一切 $\theta$ 存在; (4) 积分与微分可交换; (5) $0<{}I\left(\theta\right)=E\left[\partial\ln{}f\left(X,\theta\right)/\partial\theta\right]^{2}<+\infty$, 则称其为 C-R 正则分布族, $I\left(\theta\right)$ 称为费希尔信息量. (教材 $\S3.6$, p111)
+> 单参数分布族 $F=\left\{f\left(x,\theta\right):\theta\in\Theta\right\}$ 若满足: (1) $\Theta$ 是直线上的开区间; (2) 对任意 $\theta\in\Theta$, $f\left(x,\theta\right)>0$, 支撑与参数无关; (3) $\partial{}f/\partial\theta$ 对一切 $\theta$ 存在; (4) 积分与微分可交换; (5) $0<{}I\left(\theta\right)=E\left[\partial\ln{}f\left(X,\theta\right)/\partial\theta\right]^{2}<+\infty$, 则称其为 C-R 正则分布族, $I\left(\theta\right)$ 称为 Fisher 信息量. (教材 $\S3.6$, p111)
 
 > **定理 3.6.1 (单参数 C-R 不等式)**
 > 
@@ -116,9 +116,9 @@ $$
 
 $\blacksquare$
 
-## 习题 3.6-1 (费希尔信息量的二阶导数表示)
+## 习题 3.6-1 (Fisher 信息量的二阶导数表示)
 
-设总体 $X$ 的密度函数或分布列为 $f\left(x,\theta\right)$, 且费希尔信息量 $I\left(\theta\right)$ 存在, 如果二阶导数 $\partial^{2}f\left(x,\theta\right)/\partial\theta^{2}$ 对一切 $\theta\in\Theta$ 存在, 证明
+设总体 $X$ 的密度函数或分布列为 $f\left(x,\theta\right)$, 且 Fisher 信息量 $I\left(\theta\right)$ 存在, 如果二阶导数 $\partial^{2}f\left(x,\theta\right)/\partial\theta^{2}$ 对一切 $\theta\in\Theta$ 存在, 证明
 
 $$
 I\left(\theta\right)=-E\left[\frac{\partial^{2}\ln{}f\left(X,\theta\right)}{\partial\theta^{2}}\right].
@@ -158,7 +158,7 @@ $$
 
 $\blacksquare$
 
-## 习题 3.6-2 (负二项型分布列的费希尔信息量)
+## 习题 3.6-2 (负二项型分布列的 Fisher 信息量)
 
 设总体 $X$ 的分布列为
 
@@ -166,7 +166,7 @@ $$
 P\left\{X=x\right\}=\left(x-1\right)\theta^{2}\left(1-\theta\right)^{x-2},\quad{}x=2,3,\ldots,
 $$
 
-其中 $0<\theta<1$, 求费希尔信息量 $I\left(\theta\right)$.
+其中 $0<\theta<1$, 求 Fisher 信息量 $I\left(\theta\right)$.
 
 ### 解答 3.6-2
 
@@ -208,7 +208,7 @@ $\blacksquare$
 
 ### 解答 3.6-4
 
-先算费希尔信息量 $I\left(\theta\right)$: 该分布族是**定义 3.6.1 (正则分布族)** 意义下的 C-R 正则族 (支撑 $\left(0,+\infty\right)$ 与 $\theta$ 无关), 且
+先算 Fisher 信息量 $I\left(\theta\right)$: 该分布族是**定义 3.6.1 (正则分布族)** 意义下的 C-R 正则族 (支撑 $\left(0,+\infty\right)$ 与 $\theta$ 无关), 且
 
 $$
 \frac{\partial\ln{}f}{\partial\theta}=-\frac{1}{\theta}+\frac{x}{\theta^{2}},\quad\frac{\partial^{2}\ln{}f}{\partial\theta^{2}}=\frac{1}{\theta^{2}}-\frac{2x}{\theta^{3}},
@@ -256,7 +256,7 @@ $$
 D\left(\bar{X}^{2}-\frac{1}{n}\right)=D\left(\bar{X}^{2}\right)=\frac{2}{n^{2}}+\frac{4\mu^{2}}{n}.
 $$
 
-而 $N\left(\mu,1\right)$ 的费希尔信息量: $\ln{}f=-\frac{1}{2}\left(x-\mu\right)^{2}-\frac{1}{2}\ln2\pi$, $\partial^{2}\ln{}f/\partial\mu^{2}=-1$, 由**习题 3.6-1** 得 $I\left(\mu\right)=1$. 待估函数 $g\left(\mu\right)=\mu^{2}$, $g^{\prime}\left(\mu\right)=2\mu$, 由**定理 3.6.1 (单参数 C-R 不等式)**, C-R 下界为
+而 $N\left(\mu,1\right)$ 的 Fisher 信息量: $\ln{}f=-\frac{1}{2}\left(x-\mu\right)^{2}-\frac{1}{2}\ln2\pi$, $\partial^{2}\ln{}f/\partial\mu^{2}=-1$, 由**习题 3.6-1** 得 $I\left(\mu\right)=1$. 待估函数 $g\left(\mu\right)=\mu^{2}$, $g^{\prime}\left(\mu\right)=2\mu$, 由**定理 3.6.1 (单参数 C-R 不等式)**, C-R 下界为
 
 $$
 \frac{\left[g^{\prime}\left(\mu\right)\right]^{2}}{nI\left(\mu\right)}=\frac{4\mu^{2}}{n}.

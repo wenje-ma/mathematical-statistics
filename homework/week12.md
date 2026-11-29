@@ -16,7 +16,7 @@
 > 
 > 设 $X_1,\ldots,X_m$ 与 $Y_1,\ldots,Y_n$ 分别来自 $N\left(\mu_1,\sigma_1^{2}\right)$ 与 $N\left(\mu_2,\sigma_2^{2}\right)$ 且相互独立, 则 $\frac{S_1^{2}/\sigma_1^{2}}{S_2^{2}/\sigma_2^{2}}\sim{}F\left(m-1,n-1\right)$. (教材 $\S2.3$, p47)
 
-> **定理 2.3.8 (指数分布样本与卡方分布的关系)**
+> **定理 2.3.8 (指数分布样本与 $\chi^{2}$ 分布的关系)**
 > 
 > 设 $X_1,\ldots,X_n$ 是来自指数分布 $E\left(\lambda\right)$ 的样本, 则 $2\lambda{}n\bar{X}\sim\chi^{2}\left(2n\right)$. (教材 $\S2.3$, p47)
 
@@ -236,7 +236,7 @@ $$
 H_0:\theta\ge1000;\quad{}H_1:\theta<1000,
 $$
 
-把"低于标称值"放在备择一侧. 由**定理 2.3.8 (指数分布样本与卡方分布的关系)**, 当 $\theta=\theta_0=1000$ 时
+把"低于标称值"放在备择一侧. 由**定理 2.3.8 (指数分布样本与 $\chi^{2}$ 分布的关系)**, 当 $\theta=\theta_0=1000$ 时
 
 $$
 T=\frac{2n\bar{X}}{\theta_0}=\frac{8\times987.5}{1000}=7.90\sim\chi^{2}\left(8\right).
@@ -258,7 +258,7 @@ $$
 
 ### 解答 5.3-3
 
-由**定理 2.3.8 (指数分布样本与卡方分布的关系)**,
+由**定理 2.3.8 (指数分布样本与 $\chi^{2}$ 分布的关系)**,
 
 $$
 2m\lambda_1\bar{X}\sim\chi^{2}\left(2m\right),\quad2n\lambda_2\bar{Y}\sim\chi^{2}\left(2n\right),
@@ -280,13 +280,13 @@ $$
 
 $\blacksquare$
 
-## 习题 5.3-4 (泊松参数的大样本检验)
+## 习题 5.3-4 (Poisson 参数的大样本检验)
 
 设 $X_1,X_2,\ldots,X_n$ 为来自总体 $X\sim{}P\left(\lambda\right)$, $\lambda>0$ 的样本, 在显著性水平 $\alpha$ 下, 用大样本方法求检验假设 $H_0:\lambda=\lambda_0$; $H_1:\lambda\ne\lambda_0$ 的拒绝域.
 
 ### 解答 5.3-4
 
-泊松总体有 $E\left(X\right)=D\left(X\right)=\lambda$. 由中心极限定理, $H_0$ 成立时
+Poisson 总体有 $E\left(X\right)=D\left(X\right)=\lambda$. 由中心极限定理, $H_0$ 成立时
 
 $$
 U=\frac{\bar{X}-\lambda_0}{\sqrt{\lambda_0/n}}\xrightarrow{L}N\left(0,1\right),

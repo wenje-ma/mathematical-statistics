@@ -4,11 +4,11 @@
 > 
 > 设总体 $X$ 的密度函数为 $f(x)$, 分布函数为 $F(x)$, $X_{(k)}$ 为第 $k$ 个顺序统计量, 则 $X_{(k)}$ 的密度函数为 $g_k(y)=\frac{n!}{(k-1)!(n-k)!}\left[F(y)\right]^{k-1}\left[1-F(y)\right]^{n-k}f(y)$. (教材 $\S2.1$, p21)
 
-> **定义 2.2.1 (卡方分布)**
+> **定义 2.2.1 ($\chi^{2}$ 分布)**
 > 
-> 设 $X_1,\ldots,X_n$ 独立同分布于 $N(0,1)$, 则称 $\sum_{i=1}^{n}X_i^{2}$ 服从自由度为 $n$ 的卡方分布, 记为 $\chi^{2}(n)$. (教材 $\S2.2$, p23)
+> 设 $X_1,\ldots,X_n$ 独立同分布于 $N(0,1)$, 则称 $\sum_{i=1}^{n}X_i^{2}$ 服从自由度为 $n$ 的 $\chi^{2}$ 分布, 记为 $\chi^{2}(n)$. (教材 $\S2.2$, p23)
 
-> **定理 2.2.1 (卡方分布的密度函数)**
+> **定理 2.2.1 ($\chi^{2}$ 分布的密度函数)**
 > 
 > $\chi^{2}(n)$ 的密度函数为 $f(y)=\frac{1}{2^{n/2}\Gamma\left(n/2\right)}y^{n/2-1}\mathrm{e}^{-y/2}$ ($y>0$), $f(y)=0$ ($y\le0$). (教材 $\S2.2$, p24)
 
@@ -168,7 +168,7 @@ $$
 
 $\blacksquare$
 
-## 习题 3.4-7 (帕累托型总体两个无偏估计的有效性比较)
+## 习题 3.4-7 (Pareto 型总体两个无偏估计的有效性比较)
 
 设 $X_1,X_2$ 是来自总体 $X$ 的样本, 且 $X$ 的密度函数为 $f\left(x,\theta\right)=k\theta^{k}x^{-(k+1)}$ ($x>\theta$), $f=0$ (其他), $k>2$, $\theta>0$ 为未知参数.
 
@@ -232,7 +232,7 @@ $\blacksquare$
 
 ### 解答 3.4-10
 
-对任意 $\varepsilon>0$, 由切比雪夫不等式,
+对任意 $\varepsilon>0$, 由 Chebyshev 不等式,
 
 $$
 P\left\{\left|\hat{\theta}_n-\theta\right|\ge\varepsilon\right\}\le\frac{E\left[\left(\hat{\theta}_n-\theta\right)^{2}\right]}{\varepsilon^{2}}.
@@ -272,7 +272,7 @@ $$
 E\left(\frac{1}{n}\sum_{i=1}^{n}Y_i\right)=\ln\theta-1,\qquad D\left(\frac{1}{n}\sum_{i=1}^{n}Y_i\right)=\frac{1}{n}\to0.
 $$
 
-由切比雪夫不等式, 对任意 $\varepsilon>0$,
+由 Chebyshev 不等式, 对任意 $\varepsilon>0$,
 
 $$
 P\left\{\left|\frac{1}{n}\sum_{i=1}^{n}Y_i-\left(\ln\theta-1\right)\right|\ge\varepsilon\right\}\le\frac{1}{n\varepsilon^{2}}\to0,
@@ -350,9 +350,9 @@ $$
 f\left(x_1,\ldots,x_n,\sigma^{2}\right)=\left(2\pi\sigma^{2}\right)^{-n/2}\exp\left\{-\frac{1}{2\sigma^{2}}\sum_{i=1}^{n}x_i^{2}\right\},
 $$
 
-以 $\theta=-1/\left(2\sigma^{2}\right)$ 为自然参数, 自然参数空间为 $\left(-\infty,0\right)$, 有内点. 记 $T=\sum_{i=1}^{n}X_i^{2}$. 由**推论 3.5.1 (指数族中的一致最小方差无偏估计)**, $T$ 是充分完备统计量, 且 $T/\sigma^{2}\sim\chi^{2}(n)$ (见**定义 2.2.1 (卡方分布)**).
+以 $\theta=-1/\left(2\sigma^{2}\right)$ 为自然参数, 自然参数空间为 $\left(-\infty,0\right)$, 有内点. 记 $T=\sum_{i=1}^{n}X_i^{2}$. 由**推论 3.5.1 (指数族中的一致最小方差无偏估计)**, $T$ 是充分完备统计量, 且 $T/\sigma^{2}\sim\chi^{2}(n)$ (见**定义 2.2.1 ($\chi^{2}$ 分布)**).
 
-(1) $\sigma$. 记 $c_n=E\sqrt{\chi^{2}(n)}=\sqrt{2}\,\Gamma\left(\frac{n+1}{2}\right)/\Gamma\left(\frac{n}{2}\right)$ (由**定理 2.2.1 (卡方分布的密度函数)** 的密度直接积分可得), 则
+(1) $\sigma$. 记 $c_n=E\sqrt{\chi^{2}(n)}=\sqrt{2}\,\Gamma\left(\frac{n+1}{2}\right)/\Gamma\left(\frac{n}{2}\right)$ (由**定理 2.2.1 ($\chi^{2}$ 分布的密度函数)** 的密度直接积分可得), 则
 
 $$
 E\left(\sqrt{T}\right)=\sigma c_n,

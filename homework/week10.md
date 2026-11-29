@@ -16,7 +16,7 @@
 > 
 > 设 $X_1,\ldots,X_m$ 与 $Y_1,\ldots,Y_n$ 分别来自 $N\left(\mu_1,\sigma_1^{2}\right)$ 与 $N\left(\mu_2,\sigma_2^{2}\right)$ 且相互独立, 则 $\frac{S_1^{2}/\sigma_1^{2}}{S_2^{2}/\sigma_2^{2}}\sim{}F\left(m-1,n-1\right)$. (教材 $\S2.3$, p47)
 
-> **定理 2.3.8 (指数分布样本与卡方分布的关系)**
+> **定理 2.3.8 (指数分布样本与 $\chi^{2}$ 分布的关系)**
 > 
 > 设 $X_1,\ldots,X_n$ 是来自指数分布 $E\left(\lambda\right)$ 的样本, 则 $T=2\lambda{}n\bar{X}=\frac{2n\bar{X}}{\theta}\sim\chi^{2}\left(2n\right)$, 其中 $\theta=1/\lambda$. (教材 $\S2.3$, p47)
 
@@ -276,7 +276,7 @@ $\blacksquare$
 
 ### 解答 4.3-1
 
-记平均寿命 $\theta=1/\lambda$. 由**定理 2.3.8 (指数分布样本与卡方分布的关系)**,
+记平均寿命 $\theta=1/\lambda$. 由**定理 2.3.8 (指数分布样本与 $\chi^{2}$ 分布的关系)**,
 
 $$
 T=\frac{2n\bar{X}}{\theta}\sim\chi^{2}\left(2n\right),
@@ -312,7 +312,7 @@ $$
 
 $\blacksquare$
 
-## 习题 4.3-3 (帕累托总体参数的置信区间)
+## 习题 4.3-3 (Pareto 总体参数的置信区间)
 
 设 $X_1,X_2,\ldots,X_n$ 是来自总体 $X$ 的样本, 且 $X$ 的密度函数为
 
