@@ -24,7 +24,7 @@
 
 (2) $f(x,\theta)=\theta\exp\{-\theta{}x\}$ ($x>0$), $f=0$ ($x\le0$), $\theta>0$;
 
-(3) $f(x,\theta)=\frac{1}{2\theta}\exp\{-\frac{|x|}{\theta}\}$, $-\infty<{}x<+\infty$, $\theta>0$;
+(3) $f(x,\theta)=\frac{1}{2\theta}\exp\{-\frac{\left|x\right|}{\theta}\}$, $-\infty<{}x<+\infty$, $\theta>0$;
 
 (4) $f(x,\theta)=1$ ($\theta-0.5\le{}x\le\theta+0.5$), $f=0$ (其他), $\theta\in\mathbb{R}$;
 
@@ -48,7 +48,7 @@
 
 (2) $f(x,\theta)=\theta\exp\{-\theta{}x\}$ ($x>0$), $f=0$ ($x\le0$), $\theta>0$;
 
-(3) $f(x,\theta)=\frac{1}{2\theta}\exp\{-\frac{|x|}{\theta}\}$, $-\infty<{}x<+\infty$, $\theta>0$;
+(3) $f(x,\theta)=\frac{1}{2\theta}\exp\{-\frac{\left|x\right|}{\theta}\}$, $-\infty<{}x<+\infty$, $\theta>0$;
 
 (4) $f(x,\theta)=1$ ($\theta-0.5\le{}x\le\theta+0.5$), $f=0$ (其他), $\theta\in\mathbb{R}$;
 
