@@ -24,7 +24,7 @@
 
 ## 习题 2.4-4 (Laplace 总体的样本分布族)
 
-设 $X_1,X_2,\ldots,X_n$ 是来自 Laplace 分布的样本, 其密度函数为 $f(x)=\frac{1}{2\theta}\mathrm{e}^{-\left|x\right|/\theta}$, $-\infty<{}x<+\infty$, $\theta>0$. 证明样本分布族是指数族, 并表成指数族的自然形式, 求出自然参数空间.
+设 $X_1,X_2,\ldots,X_n$ 是来自 Laplace 分布的样本, 其密度函数为 $f(x)=\frac{1}{2\theta}\mathrm{e}^{-\lvert{}x\rvert/\theta}$, $-\infty<{}x<+\infty$, $\theta>0$. 证明样本分布族是指数族, 并表成指数族的自然形式, 求出自然参数空间.
 
 ## 习题 2.4-5 (Rayleigh 总体的样本分布族)
 
