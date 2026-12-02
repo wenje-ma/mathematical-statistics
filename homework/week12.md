@@ -48,7 +48,7 @@ $$
 
 ## 习题 5.3-3 (两指数总体参数比的检验)
 
-设 $X_1,X_2,\ldots,X_m$ 是来自指数分布总体 $E(\lambda_1)$ 的样本, $Y_1,Y_2,\ldots,Y_n$ 是来自 $E(\lambda_2)$ 的样本, 且两样本相互独立, 在显著性水平 $\alpha$ 下检验假设
+设 $X_1,X_2,\ld,X_m$ 是来自指数分布总体 $E(\lambda_1)$ 的样本, $Y_1,Y_2,\ld,Y_n$ 是来自 $E(\lambda_2)$ 的样本, 且两样本相互独立, 在显著性水平 $\alpha$ 下检验假设
 
 $$
 H_0:\lambda_1=\lambda_2;\quad{}H_1:\lambda_1\ne\lambda_2.
@@ -56,7 +56,7 @@ $$
 
 ## 习题 5.3-4 (Poisson 参数的大样本检验)
 
-设 $X_1,X_2,\ldots,X_n$ 为来自总体 $X\sim{}P(\lambda)$, $\lambda>0$ 的样本, 在显著性水平 $\alpha$ 下, 用大样本方法求检验假设 $H_0:\lambda=\lambda_0$; $H_1:\lambda\ne\lambda_0$ 的拒绝域.
+设 $X_1,X_2,\ld,X_n$ 为来自总体 $X\sim{}P(\lambda)$, $\lambda>0$ 的样本, 在显著性水平 $\alpha$ 下, 用大样本方法求检验假设 $H_0:\lambda=\lambda_0$; $H_1:\lambda\ne\lambda_0$ 的拒绝域.
 
 ## 习题 5.3-6 (比例的大样本检验)
 

@@ -2,18 +2,18 @@
 
 ## 习题 3.5-7 (正态总体中若干可估函数的一致最小方差无偏估计)
 
-设 $X_1,X_2,\ldots,X_n$ 是来自正态总体 $N(\mu,\sigma^{2})$ 的样本, 其中 $\mu\in\mathbb{R}$, $\sigma>0$ 都是未知参数.
+设 $X_1,X_2,\ld,X_n$ 是来自正态总体 $N(\mu,\sigma^{2})$ 的样本, 其中 $\mu\in\bb{R}$, $\sigma>0$ 都是未知参数.
 
 (1) 分别求 $\mu+\sigma^{2}$ 和 $\mu^{2}/\sigma^{2}$ 的一致最小方差无偏估计;
 
-(2) 证明 $\bar{X}^{2}-\frac{S^{2}}{n}$ 是 $\mu^{2}$ 的一致最小方差无偏估计.
+(2) 证明 $\bar{X}^{2}-\fr{S^{2}}{n}$ 是 $\mu^{2}$ 的一致最小方差无偏估计.
 
 ## 习题 3.6-1 (Fisher 信息量的二阶导数表示)
 
-设总体 $X$ 的密度函数或分布列为 $f(x,\theta)$, 且 Fisher 信息量 $I(\theta)$ 存在, 如果二阶导数 $\partial^{2}f(x,\theta)/\partial\theta^{2}$ 对一切 $\theta\in\Theta$ 存在, 证明
+设总体 $X$ 的密度函数或分布列为 $f(x,\theta)$, 且 Fisher 信息量 $I(\theta)$ 存在, 如果二阶导数 $\pa^{2}f(x,\theta)/\pa\theta^{2}$ 对一切 $\theta\in\Theta$ 存在, 证明
 
 $$
-I(\theta)=-E[\frac{\partial^{2}\ln{}f(X,\theta)}{\partial\theta^{2}}].
+I(\theta)=-E[\fr{\pa^{2}\ln{}f(X,\theta)}{\pa\theta^{2}}].
 $$
 
 ## 习题 3.6-2 (负二项型分布列的 Fisher 信息量)
@@ -21,39 +21,39 @@ $$
 设总体 $X$ 的分布列为
 
 $$
-P\{X=x\}=(x-1)\theta^{2}(1-\theta)^{x-2},\quad{}x=2,3,\ldots,
+P\{X=x\}=(x-1)\theta^{2}(1-\theta)^{x-2},\quad{}x=2,3,\ld,
 $$
 
 其中 $0<\theta<1$, 求 Fisher 信息量 $I(\theta)$.
 
 ## 习题 3.6-4 (指数分布尺度参数的有效估计)
 
-设 $X_1,X_2,\ldots,X_n$ 是来自总体 $X$ 的样本, 且 $X$ 的密度函数为 $f(x,\theta)=\frac{1}{\theta}\mathrm{e}^{-x/\theta}$ ($x>0$), $f=0$ ($x\le0$), 其中 $\theta>0$ 为未知参数, 求 $\theta$ 的一致最小方差无偏估计, 并证明其方差等于 C-R 下界, 即它是有效估计.
+设 $X_1,X_2,\ld,X_n$ 是来自总体 $X$ 的样本, 且 $X$ 的密度函数为 $f(x,\theta)=\fr{1}{\theta}\rm{e}^{-x/\theta}$ ($x>0$), $f=0$ ($x\le0$), 其中 $\theta>0$ 为未知参数, 求 $\theta$ 的一致最小方差无偏估计, 并证明其方差等于 C-R 下界, 即它是有效估计.
 
 ## 习题 3.6-6 ($\mu^{2}$ 的一致最小方差无偏估计及其效率)
 
-设 $X_1,X_2,\ldots,X_n$ 是来自正态总体 $N(\mu,1)$ 的样本, $\mu\in\mathbb{R}$ 未知, 证明:
+设 $X_1,X_2,\ld,X_n$ 是来自正态总体 $N(\mu,1)$ 的样本, $\mu\in\bb{R}$ 未知, 证明:
 
-(1) $\bar{X}^{2}-\frac{1}{n}$ 是 $\mu^{2}$ 的一致最小方差无偏估计;
+(1) $\bar{X}^{2}-\fr{1}{n}$ 是 $\mu^{2}$ 的一致最小方差无偏估计;
 
-(2) $\bar{X}^{2}-\frac{1}{n}$ 的方差大于 C-R 下界, 即它不是有效估计.
+(2) $\bar{X}^{2}-\fr{1}{n}$ 的方差大于 C-R 下界, 即它不是有效估计.
 
 ## 习题 4.1-4 (由置信区间反求置信水平)
 
-设 $X_1,X_2,\ldots,X_n$ 是来自正态总体 $N(\mu,\sigma^{2})$ 的样本, $\mu\in\mathbb{R}$ 未知, $\sigma>0$ 已知, 记 $\bar{X}=\frac{1}{n}\sum_{i=1}^{n}X_i$. 当 $\mu$ 的置信区间为
+设 $X_1,X_2,\ld,X_n$ 是来自正态总体 $N(\mu,\sigma^{2})$ 的样本, $\mu\in\bb{R}$ 未知, $\sigma>0$ 已知, 记 $\bar{X}=\fr{1}{n}\sum_{i=1}^{n}X_i$. 当 $\mu$ 的置信区间为
 
 $$
-[\bar{X}-\frac{\sigma}{\sqrt{n}}u_{0.05},\bar{X}+\frac{\sigma}{\sqrt{n}}u_{0.05}]
+[\bar{X}-\fr{\sigma}{\sqrt{n}}u_{0.05},\bar{X}+\fr{\sigma}{\sqrt{n}}u_{0.05}]
 $$
 
 时, 求置信水平 ($u_{\alpha}$ 为标准正态分布的上 $\alpha$ 分位数).
 
 ## 习题 4.1-5 (由单侧置信上限反求置信水平)
 
-设 $X_1,X_2,\ldots,X_n$ 是来自正态总体 $N(\mu,\sigma^{2})$ 的样本, $\mu\in\mathbb{R}$, $\sigma>0$ 均未知, 记 $\bar{X}=\frac{1}{n}\sum_{i=1}^{n}X_i$, $S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\bar{X})^{2}$. 当 $\mu$ 的置信上限为
+设 $X_1,X_2,\ld,X_n$ 是来自正态总体 $N(\mu,\sigma^{2})$ 的样本, $\mu\in\bb{R}$, $\sigma>0$ 均未知, 记 $\bar{X}=\fr{1}{n}\sum_{i=1}^{n}X_i$, $S^{2}=\fr{1}{n-1}\sum_{i=1}^{n}(X_i-\bar{X})^{2}$. 当 $\mu$ 的置信上限为
 
 $$
-\bar{X}+\frac{S}{\sqrt{n}}t_{0.05}(n-1)
+\bar{X}+\fr{S}{\sqrt{n}}t_{0.05}(n-1)
 $$
 
 时, 求置信水平 ($t_{\alpha}(m)$ 为 $t(m)$ 分布的上 $\alpha$ 分位数).
