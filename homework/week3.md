@@ -32,7 +32,7 @@ $$
 
 设随机变量 $X$ 服从参数为 $\alpha$, $\lambda$ 的 $\Gamma$ 分布 $Ga(\alpha,\lambda)$, $\alpha>0$, $\lambda>0$. 证明:
 
-(1) $X$ 的特征函数为 $\varphi(t)=(1-\frac{\mathrm{i}t}{\lambda})^{-\alpha}$;
+(1) $X$ 的特征函数为 $\varphi(t)=(1-\frac{it}{\lambda})^{-\alpha}$;
 
 (2) $E(X^{k})=\frac{\Gamma(\alpha+k)}{\Gamma(\alpha)}\frac{1}{\lambda^{k}}$, 特别地, $E(X)=\frac{\alpha}{\lambda}$, $D(X)=\frac{\alpha}{\lambda^{2}}$;
 
@@ -51,7 +51,7 @@ $$
 以 $f_n(x)$ 表示自由度为 $n$ 的 $t$ 变量的密度函数, 证明:
 
 $$
-\lim_{n\to+\infty}f_n(x)=\frac{1}{\sqrt{2\pi}}\mathrm{e}^{-\frac{x^{2}}{2}}.
+\lim_{n\to+\infty}f_n(x)=\frac{1}{\sqrt{2\pi}}e^{-\frac{x^{2}}{2}}.
 $$
 
 ## 习题 2.2-10 (自由度 1,1 的 F 变量的中位点)

@@ -14,9 +14,9 @@
 
 (1) 总体 $X$ 服从几何分布, 其分布列为 $P\{X=x\}=(1-p)^{x-1}p$, $0<{}p<1$, $x=1,2,\ldots$;
 
-(2) 总体 $X$ 服从指数分布, 其密度函数为 $f(x)=\lambda\mathrm{e}^{-\lambda{}x}$ ($x>0$), $f(x)=0$ (其他), 其中 $\lambda>0$;
+(2) 总体 $X$ 服从指数分布, 其密度函数为 $f(x)=\lambdae^{-\lambda{}x}$ ($x>0$), $f(x)=0$ (其他), 其中 $\lambda>0$;
 
-(3) 总体 $X$ 的密度函数为 $f(x)=\frac{\lambda}{2}\mathrm{e}^{-\lambda\lvert{}x\rvert}$, $-\infty<{}x<+\infty$, 其中 $\lambda>0$.
+(3) 总体 $X$ 的密度函数为 $f(x)=\frac{\lambda}{2}e^{-\lambda\lvert{}x\rvert}$, $-\infty<{}x<+\infty$, 其中 $\lambda>0$.
 
 ## 习题 1-6 (七个总体的样本分布族)
 
