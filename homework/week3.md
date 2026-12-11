@@ -32,7 +32,7 @@ $$
 
 设随机变量 $X$ 服从参数为 $\alpha$, $\lambda$ 的 $\Gamma$ 分布 $Ga(\alpha,\lambda)$, $\alpha>0$, $\lambda>0$. 证明:
 
-(1) $X$ 的特征函数为 $\varphi(t)=(1-\frac{it}{\lambda})^{-\alpha}$;
+(1) $X$ 的特征函数为 $\phi(t)=(1-\frac{it}{\lambda})^{-\alpha}$;
 
 (2) $E(X^{k})=\frac{\Gamma(\alpha+k)}{\Gamma(\alpha)}\frac{1}{\lambda^{k}}$, 特别地, $E(X)=\frac{\alpha}{\lambda}$, $D(X)=\frac{\alpha}{\lambda^{2}}$;
 
